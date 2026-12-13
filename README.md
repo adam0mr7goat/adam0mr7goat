@@ -6,7 +6,9 @@ I have experience with:
 * Java
 * C
 * Python
-* kotlin ( Android dev language ) , small experience 
+* kotlin ( Android dev language ) , small experience
+* C#
+* HtML - JavaSc - PHP - CSS 
 
 
 ive make alot of works , you can see in my profile , the most important one for me , is the 
